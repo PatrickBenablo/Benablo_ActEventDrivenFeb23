@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🏸 Badminton Quest</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Loading screen -->
+    <div id="loader">
+        <div class="shuttle">🏸</div>
+        <h2>Loading your quest…</h2>
+        <div class="spin"></div>
+    </div>
+
+    <!-- Progress bar sa itaas -->
+    <div id="bar"></div>
+
+    <!-- HUD: screen info sa taas-tuo -->
+    <div id="hud">
+        🏸 HUD<br> 📐 <span id="size"></span><br> 📱 <span id="dev"></span>
+    </div>
+
+    <!-- Boss warning banner -->
+    <div id="banner">⚠️ Boss Approaching!</div>
+
+    <main>
+        <!-- Hero section -->
+        <section id="hero">
+            <h1>🏸 Start Quest</h1>
+            <p>Scroll down to unlock each level!</p>
+            <span class="badge">↓ Scroll to Begin ↓</span>
+        </section>
+
+        <!-- Levels -->
+        <section class="lvl locked">
+            <h2>🔒 Level 1: Basics</h2>
+            <p>Court is 13.4m long. Shuttlecock weighs 4.74–5.50g. Master your grip!</p>
+        </section>
+
+        <section class="lvl locked">
+            <h2>🔒 Level 2: Footwork</h2>
+            <p>Return to center after each shot. Practice 6-point footwork daily!</p>
+        </section>
+
+        <section class="lvl locked">
+            <h2>🔒 Level 3: Strokes</h2>
+            <p><b>Clear</b> — deep. <b>Drop</b> — near net. <b>Smash</b> — fastest: 493 km/h!</p>
+        </section>
+
+        <section class="lvl locked">
+            <h2>🔒 Level 4: Strategy</h2>
+            <p>Attack above net height. First to 21 wins — best of 3 games!</p>
+        </section>
+
+        <!-- Boss section -->
+        <section class="lvl locked" id="boss">
+            <h2>⚔️ BOSS: Grand Final</h2>
+            <p>Every champion was once a beginner who refused to give up!</p>
+            <span class="badge">🏆 QUEST COMPLETE!</span>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
